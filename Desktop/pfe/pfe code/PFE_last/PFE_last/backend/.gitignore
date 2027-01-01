@@ -1,0 +1,10 @@
+# Secrets and private data
+.env
+*.env
+!.env.example
+backup/*
+uploads/documents/*
+uploads/ocr/*
+ocr result/*
+ollama answer/*
+!.gitkeep
